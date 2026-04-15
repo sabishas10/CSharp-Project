@@ -1,0 +1,13 @@
+C:\Users\shabi\OneDrive\Desktop\ESOFT\Unit 10 - Programming With C#\Final Project\bin\Debug\Final Project.exe.config
+C:\Users\shabi\OneDrive\Desktop\ESOFT\Unit 10 - Programming With C#\Final Project\bin\Debug\Final Project.exe
+C:\Users\shabi\OneDrive\Desktop\ESOFT\Unit 10 - Programming With C#\Final Project\bin\Debug\Final Project.pdb
+C:\Users\shabi\OneDrive\Desktop\ESOFT\Unit 10 - Programming With C#\Final Project\obj\Debug\Final Project.csproj.AssemblyReference.cache
+C:\Users\shabi\OneDrive\Desktop\ESOFT\Unit 10 - Programming With C#\Final Project\obj\Debug\Final_Project.Form1.resources
+C:\Users\shabi\OneDrive\Desktop\ESOFT\Unit 10 - Programming With C#\Final Project\obj\Debug\Final_Project.Properties.Resources.resources
+C:\Users\shabi\OneDrive\Desktop\ESOFT\Unit 10 - Programming With C#\Final Project\obj\Debug\Final Project.csproj.GenerateResource.cache
+C:\Users\shabi\OneDrive\Desktop\ESOFT\Unit 10 - Programming With C#\Final Project\obj\Debug\Final Project.csproj.CoreCompileInputs.cache
+C:\Users\shabi\OneDrive\Desktop\ESOFT\Unit 10 - Programming With C#\Final Project\obj\Debug\Final Project.exe
+C:\Users\shabi\OneDrive\Desktop\ESOFT\Unit 10 - Programming With C#\Final Project\obj\Debug\Final Project.pdb
+C:\Users\shabi\OneDrive\Desktop\ESOFT\Unit 10 - Programming With C#\Final Project\obj\Debug\Final_Project.Form2.resources
+C:\Users\shabi\OneDrive\Desktop\ESOFT\Unit 10 - Programming With C#\Final Project\obj\Debug\Final_Project.Form3.resources
+C:\Users\shabi\OneDrive\Desktop\ESOFT\Unit 10 - Programming With C#\Final Project\obj\Debug\Final_Project.Form4.resources
